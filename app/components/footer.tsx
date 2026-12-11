@@ -40,7 +40,7 @@ function Footer (){
 
   const socialIcons = [
      { href: "https://www.patreon.com/Trophaigle", label: "Patreon", icon: SiPatreon },
-     { href: "#", label: "Instagram", icon: SiInstagram },
+     { href: "https://www.instagram.com/thomas_srfn/", label: "Instagram", icon: SiInstagram },
      { href: "https://www.youtube.com/@trophaigle8801", label: "YouTube", icon: SiYoutube },
      { href: "https://www.linkedin.com/in/thomas-serafin", label: "LinkedIn", icon: SiLinkedin },
   ];
