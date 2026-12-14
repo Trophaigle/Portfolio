@@ -57,6 +57,7 @@ const col1 = [
 const col2 = [
   { src: "/images/oeuvresGraphiques/Gavarnie_rogne.jpg", tech: Technique.AQUARELLE },
   { src: "/images/oeuvresGraphiques/RosaEnflorece_rogne.png", tech: Technique.PENCIL_DRAWING },
+  { src: "/images/oeuvresGraphiques/paintedLetter_rogne.jpg", tech: Technique.OIL_PAINTING },
   { src: "/images/oeuvresGraphiques/cat.jpg", tech: Technique.COLORPENCIL_DRAWING },
   { src: "/images/oeuvresGraphiques/pirate_rogne.jpg", tech: Technique.ACR_PAINTING },
   { src: "/images/oeuvresGraphiques/schindler.jpg", tech: Technique.PENCIL_DRAWING },
