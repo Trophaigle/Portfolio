@@ -11,6 +11,13 @@ export interface MusicPiece {
 // Example data
 export const musicData: MusicPiece[] = [
   {
+    slug: "hi-diddle-dee-dee",
+    type: "orchestra",
+    pdfUrl: "/music/hi-diddle-dee-dee/HiDiddleDeeDeeTempCover.pdf",
+    videoUrl: "https://www.youtube.com/embed/JtbSURNC2zc?si=MH4WPKngnSe70fuC",
+    sketches: []
+  },
+  {
     slug: "theme-passion",
     type: "orchestra",
     pdfUrl: "/music/theme-passion/ThemeDelaPassion.pdf",
@@ -23,6 +30,13 @@ export const musicData: MusicPiece[] = [
     isNew: true,
     videoUrl: "https://www.youtube.com/embed/f_0fT9AMsbQ?si=EKFQZy1j1gG1QgD3",
     sketches: []
+  },
+  {
+    slug: "nar-det-lider-mot-jul",
+    type: "orchestra",
+    pdfUrl: "/music/nar-det-lider-mot-jul/FinalVersion_CoverPlusSheet.pdf",
+    
+    sketches: ["/music/nar-det-lider-mot-jul/page1SketchPapierNarDetLiderMotJul.jpg", "/sketches/autre_bout.jpg"]
   },
   {
     slug: "99-LuftBallons",
@@ -53,20 +67,7 @@ export const musicData: MusicPiece[] = [
     videoUrl: "https://www.youtube.com/embed/pzbkw3pux2g?si=xJnk3lGk7MNIRmj4",
     sketches: []
   },
-    {
-    slug: "nar-det-lider-mot-jul",
-    type: "orchestra",
-    pdfUrl: "/music/nar-det-lider-mot-jul/FinalVersion_CoverPlusSheet.pdf",
     
-    sketches: ["/music/nar-det-lider-mot-jul/page1SketchPapierNarDetLiderMotJul.jpg", "/sketches/autre_bout.jpg"]
-  },
-  {
-    slug: "hi-diddle-dee-dee",
-    type: "orchestra",
-    pdfUrl: "/music/hi-diddle-dee-dee/HiDiddleDeeDeeTempCover.pdf",
-    
-    sketches: []
-  },
   {
     slug: "petit-nocturne-sankta-lucia",
     type: "piano",
